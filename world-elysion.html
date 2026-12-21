@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>마력과 헤르멘 · 엘리시온 아카데미 세계관</title>
+<meta name="claude:search" content="현재 지구를 배경으로 마력, 헤르멘, 학파, 길드, 엘리시온 아카데미를 소개하는 이능 학원 세계관 설정집. 등급과 능력 유형, 아카데미 월별 일정, 학생 유형을 탭으로 볼 수 있다. 보랏빛 마력 테마의 차분한 문서형 페이지로, 헌터 아카데미물이나 능력자 학원물 설정집과 비슷하다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=Nanum+Myeongjo:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eceaf3;--card:#f8f7fc;--ink:#1d1b33;--mute:#5b5873;--line:#cdc9de;--acc:#5a3fd1;--acc2:#b8741a;--on:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15132a;--card:#1f1c3a;--ink:#ebe8fa;--mute:#a29fc0;--line:#34305a;--acc:#a592ff;--acc2:#e6a85a;--on:#15132a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15132a;--card:#1f1c3a;--ink:#ebe8fa;--mute:#a29fc0;--line:#34305a;--acc:#a592ff;--acc2:#e6a85a;--on:#15132a;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.75 "IBM Plex Sans KR","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px 64px}
+h1,h2,h3{font-family:"Nanum Myeongjo","Noto Serif KR",serif;letter-spacing:-.01em}
+.hero{padding:56px 0 36px}
+.emblem{width:88px;height:88px;display:block;margin:0 0 18px}
+.ico{width:44px;height:44px;display:block;margin-bottom:8px}
+.oi{margin:0 0 10px;min-height:64px}.oi svg{width:64px;height:64px;display:block}
+h1{font-size:clamp(34px,7vw,60px);line-height:1.15;margin:0 0 14px;font-weight:800}
+.sub{color:var(--mute);margin:0 0 30px;max-width:36em}
+.lab{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.lab h2{font-size:18px;margin:0 0 4px}.lab p{margin:0 0 14px;color:var(--mute);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chips button{font:inherit;font-size:15px;border:1px solid var(--line);background:none;color:var(--ink);padding:8px 14px;border-radius:99px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.out{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:baseline;min-height:70px}
+.out b{color:var(--acc);font-weight:500}.out strong{font-size:20px;font-weight:700}
+.toc{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:4px;overflow-x:auto;background:var(--bg);border-bottom:1px solid var(--line);margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.toc a{font-size:15px;border-bottom:3px solid transparent;color:var(--mute);padding:12px 14px;text-decoration:none;white-space:nowrap}
+.panel section{padding-top:48px}
+.toc a[aria-current="true"]{color:var(--ink);border-bottom-color:var(--acc);font-weight:700}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.panel h2{font-size:26px;margin:0 0 8px}
+.panel h3{font-size:20px;margin:34px 0 8px}
+.panel p{max-width:40em;margin:0 0 12px}
+.mute{color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0}
+.item{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.item h4{margin:0 0 4px;font-size:17px}.item small{color:var(--acc);font-weight:500}
+.item p,.item li{color:var(--mute);font-size:15px}.item p{margin:6px 0 0}
+.item ul{margin:8px 0 0;padding-left:18px}
+.tbl{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{color:var(--acc);font-weight:500;white-space:nowrap}
+.scroll{overflow-x:auto}
+.tl{list-style:none;margin:14px 0;padding:0 0 0 22px;border-left:2px solid var(--acc)}
+.tl li{position:relative;padding:0 0 20px 18px}
+.tl li::before{content:"";position:absolute;left:-30px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.tl b{display:block}.tl span{color:var(--mute);font-size:15px}
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:14px 0}
+.cal .item.rest{border-style:dashed}
+.cal .m{font:800 22px "Nanum Myeongjo",serif;color:var(--acc2)}
+.callout{border-left:4px solid var(--acc2);padding:4px 16px;margin:18px 0;background:var(--card);border-radius:0 8px 8px 0}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media (prefers-reduced-motion:no-preference){.out{animation:f .35s ease-out}@keyframes f{from{opacity:.2}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <svg class="emblem" viewBox="0 0 96 96" role="img" aria-label="마력 문양"><circle cx="48" cy="48" r="44" fill="none" stroke="var(--acc)" stroke-width="2"/><polygon points="48,12 79,30 79,66 48,84 17,66 17,30" fill="none" stroke="var(--acc)" stroke-width="2"/><circle cx="48" cy="48" r="16" fill="none" stroke="var(--acc2)" stroke-width="2.5"/><circle cx="48" cy="48" r="6" fill="var(--acc2)"/><g fill="var(--acc)"><circle cx="48" cy="12" r="3"/><circle cx="79" cy="66" r="3"/><circle cx="17" cy="66" r="3"/></g></svg>
+    <h1>마력과 헤르멘,<br>엘리시온 아카데미</h1>
+    <p class="sub">모든 인간은 마력을 가지고 태어난다. 그 마력을 어떻게 해석하느냐가 능력을 결정하고, 능력을 가르치고 물려주는 사람들이 학파와 길드를 이루었다.</p>
+    <div class="grid">
+      <article class="item"><h4>마력</h4><p>모든 인간이 태어날 때부터 가진 에너지. 그 자체로는 특별한 현상을 일으키지 못한다.</p></article>
+      <article class="item"><h4>해석</h4><p>마력에 성질과 작용을 주는 개인 고유의 과정. 해석이 다르면 같은 마력에서도 전혀 다른 능력이 나온다.</p></article>
+      <article class="item"><h4>헤르멘</h4><p>마력을 특정한 방식으로 해석해 구현하는 고유한 이능. 타고나는 것이 아니라 배워서 얻는다.</p></article>
+    </div>
+  </header>
+
+  <nav class="toc" id="toc" aria-label="목차"></nav>
+  <main id="view" class="panel"></main>
+
+  <footer>이 페이지는 지금까지 확정된 설정만 담고 있습니다. 인물, 인물 관계, 핵심 사건은 아직 정해지지 않아 포함하지 않았습니다.</footer>
+</div>
+
+<script>
+function ic(b){return '<svg class="ico" viewBox="0 0 48 48" fill="none" stroke="var(--acc)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+b+'</svg>'}
+var IC={g:ic('<circle cx="24" cy="24" r="13"/><circle cx="24" cy="24" r="4" fill="var(--acc)"/>'),s:ic('<polygon points="24,6 42,24 24,42 6,24"/><circle cx="24" cy="24" r="5"/>'),r:ic('<path d="M24 5L28 20L43 24L28 28L24 43L20 28L5 24L20 20Z"/>'),x:ic('<circle cx="24" cy="24" r="15" stroke-dasharray="5 5"/><rect x="18" y="18" width="12" height="12" transform="rotate(45 24 24)"/>')};
+function fi(b){return '<svg viewBox="0 0 48 48" fill="none" stroke="var(--acc2)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">'+b+'</svg>'}
+var FI=[fi('<circle cx="32" cy="24" r="9" fill="var(--acc2)" fill-opacity=".25"/><path d="M4 18h14M2 24h18M4 30h14"/>'),fi('<polygon points="24,4 28,17 41,11 33,22 44,26 31,30 36,43 24,34 12,43 17,30 4,26 15,22 7,11 20,17"/>'),fi('<rect x="20" y="6" width="8" height="26" rx="4"/><circle cx="24" cy="38" r="6" fill="var(--acc2)" fill-opacity=".3"/><path d="M34 12h6M34 20h6M34 28h6"/>'),fi('<path d="M24 5C29 14 38 19 38 31a14 14 0 0 1-28 0C10 23 16 19 18 12c2 4 4 1 6-7z"/><circle cx="19" cy="30" r="2" fill="var(--acc2)"/><circle cx="29" cy="30" r="2" fill="var(--acc2)"/>')];
+function item(t,s,p,l,i){return '<article class="item">'+(i||'')+'<h4>'+t+'</h4>'+(s?'<small>'+s+'</small>':'')+(p?'<p>'+p+'</p>':'')+(l?'<ul>'+l.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>':'')+'</article>'}
+function tbl(h,rows){return '<div class="scroll"><table class="tbl"><thead><tr>'+h.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr></thead><tbody>'+rows.map(function(r){return '<tr>'+r.map(function(c,i){return (i?'<td>':'<th>')+c+(i?'</td>':'</th>')}).join('')+'</tr>'}).join('')+'</tbody></table></div>'}
+function tl(a,b){return '<li><b>'+a+'</b><span>'+b+'</span></li>'}
+var P=[["A","마력을 불꽃으로 해석","화염구를 발사한다."],["B","마력을 연소 현상으로 해석","주변의 물질을 폭발시킨다."],["C","마력을 열에너지로 해석","온도를 자유롭게 조절한다."],["D","마력을 화염의 형태로 해석","불꽃으로 이루어진 생명체를 만든다."]];
+function initInterp(){var ch=document.getElementById("chips"),o1=document.getElementById("o1"),o2=document.getElementById("o2");
+P.forEach(function(p,i){var b=document.createElement("button");b.textContent=p[0]+"의 해석";b.onclick=function(){pick(i)};ch.appendChild(b)});
+function pick(i){Array.prototype.forEach.call(ch.children,function(b,j){b.setAttribute("aria-pressed",i===j)});o1.textContent=P[i][1];o2.textContent=P[i][2];document.getElementById("oi").innerHTML=FI[i]}
+pick(0)}
+
+var D={
+world:{l:"세계",h:function(){return '<h2>세계의 기본 구조</h2>'+
+ '<p>이 세계는 마력을 기반으로 한 개인의 고유 능력, 헤르멘을 중심으로 형성되어 있다. 헤르멘을 공유하고 전수하는 집단은 학파가 되고, 여러 학파가 모여 길드를 이룬다. 길드는 정치와 경제에 영향력을 행사하며 세계의 주요 권력 구조를 만든다.</p>'+
+ '<div class="grid">'+item("시대와 장소","현재의 지구","마력의 개념과 헤르멘이라는 조작 방식이 알려진 지 100년이 지났다.")+item("국가","의미가 거의 사라짐","세계는 국가가 아니라 길드를 중심으로 나뉘어 있다.")+item("교류의 장","엘리시온 아카데미","길드들이 서로를 견제하면서도 교류하도록 만들어진 중립적인 교육기관.")+'</div>'+
+ '<h3>연표</h3><ol class="tl">'+tl("약 100년 전","마력의 존재와 헤르멘이라는 조작 방식이 알려졌다.")+tl("아카데미 설립 이전","자신의 능력을 공개하는 것은 약점을 드러내는 일이었기에 길드 간 교류가 극도로 제한되었다.")+tl("현재","길드가 세계를 나누고 있으며, 엘리시온 아카데미가 운영되고 있다.")+'</ol>'}},
+interp:{l:"해석 체험",h:function(){return '<h2>같은 화염, 다른 해석</h2><p>화염을 다루는 네 사람이 마력을 서로 다르게 이해하면 능력이 어떻게 달라지는지 눌러서 확인해 보세요. 모두 화염이지만 해석과 발현 원리가 달라 엄연히 별개의 능력으로 구분됩니다.</p><div class="lab"><div class="chips" id="chips"></div><div class="oi" id="oi" aria-hidden="true"></div><div class="out" aria-live="polite"><b>해석</b><strong id="o1"></strong><b>발현</b><span id="o2"></span></div></div>'}},
+power:{l:"마력의 세 요소",h:function(){return '<h2>마력의 세 요소</h2><p class="mute">세 요소는 서로 독립적으로 작용한다.</p>'+
+ tbl(["요소","설명","성장"],[["선천적 마력량","태어날 때 결정되는 기본 보유량","재능의 영향이 커서 성장에 한계가 있다."],["마력 제어력","마력을 얼마나 정교하게 다루는가","훈련으로 상당한 수준까지 성장한다."],["마력 효율","같은 현상을 구현할 때 소비하는 마력이 얼마나 적은가","능력에 대한 이해와 숙련으로 향상된다."]])+
+ '<p>마력이 적어도 제어력과 효율이 뛰어나면 강력한 능력을 낼 수 있고, 마력이 많아도 제어력이 부족하면 충분히 쓰지 못한다. 노력으로 강해질 수는 있어도 선천적으로 마력이 많은 사람과의 격차를 완전히 메우기는 어렵다.</p>'}},
+grade:{l:"등급",h:function(){return '<h2>등급 체계</h2><p>마력의 양과 능력의 등급은 별개다. 등급은 S, A, B, C, D 다섯 단계이고, 헤르멘마다 따로 매겨진다.</p>'+
+ tbl(["등급","특징"],[["S","기존 능력의 상식을 벗어난 수준. 전황이나 사회 구조를 바꿀 수 있다. 전투력이 약해도 전략적 가치가 크면 S가 될 수 있다."],["A","강력하거나 활용도가 매우 높다. 길드의 핵심 전력으로 평가된다."],["B","충분한 전투 능력을 갖췄다. 일반적인 길드 구성원이 주로 해당한다."],["C","활용 범위가 제한적이거나 전투 효율이 낮다."],["D","효과가 미미하거나 활용하기 어렵다."]])+
+ '<h3>평가 기준</h3><div class="grid">'+item("위력","","능력이 만들어내는 결과의 강도.")+item("효율","","소비하는 마력 대비 성능.")+item("복잡성","","얼마나 정교하고 다양한 현상을 구현하는가.")+item("활용성","","전투, 정찰, 지원 등 다양한 상황에서 쓸 수 있는가.")+'</div>'+
+ '<h3>화염 능력으로 보는 등급 차이</h3>'+tbl(["수준","등급"],[["단순한 화염구 발사","B"],["고온의 화염을 자유롭게 조종","A"],["광범위한 화염 폭풍을 정교하게 제어","S"]])+
+ '<p>등급이 승패를 결정하지는 않는다. 상성과 전술적 판단에 따라 하위 등급이 상위 등급을 제압하기도 한다.</p>'+
+ '<h3>마력 등급</h3><p>마력 자체도 S에서 D까지 다섯 단계로 나뉘며, 선천적 마력량, 제어력, 효율을 종합해 평가한다.</p>'}},
+type:{l:"능력 유형",h:function(){return '<h2>능력의 종류와 희귀도</h2><p>능력은 희귀도와 발현 특성에 따라 네 유형으로 나뉜다. 유형은 강약을 뜻하지 않는다.</p><div class="grid">'+
+ item("일반계","가장 흔함","직관적인 원리를 가져 비슷한 발현 방식의 능력자가 많고, 관련 학파도 많다.",["염력","화염","물","얼음","바람","전기","신체 강화"],IC.g)+
+ item("특수계","일반계보다 희귀","활용 방식이 독특하거나 복잡하다. 발현이 조금만 달라도 별개의 능력이나 학파가 될 수 있다.",["은신","회복","감각 공유","정신 간섭","독","중력 조작","소리 조작"],IC.s)+
+ item("희귀계","극소수만 보유","전파가 극도로 어렵다. 능력자가 죽거나 전수에 실패하면 학파가 사라지기도 한다.",["공간 이동","시간 감각 조작","능력 복제","능력 봉쇄","인과 간섭","기억 조작"],IC.r)+
+ item("특이계","기존 분류로 설명하기 어려움","희귀계보다 반드시 강한 것은 아니지만, 평가하기 어려워 특별 관리 대상이 될 수 있다.",["자신의 마력을 물질로 변환","타인의 능력을 재해석","특정 조건에서만 발동","발현 원리가 상식과 다른 경우"],IC.x)+'</div>'}},
+school:{l:"학파와 길드",h:function(){return '<h2>학파</h2><p>학파는 같은 능력을 가진 사람들의 단순한 모임이 아니라, 같은 마력 해석 방식과 발현 원리를 공유하는 집단이다. 같은 화염이라도 화염구를 쏘는 방식과 화염을 실처럼 조종하는 방식은 서로 다른 학파다.</p><div class="grid">'+
+ item("탄생","","창시자가 독자적인 능력을 개발하고, 인연이 있는 사람들에게 전수한다. 소문을 듣고 찾아온 사람이 늘며 학파가 자리 잡는다.")+
+ item("규모","","규모가 곧 우수성은 아니다. 뛰어난 능력일수록 전수가 어려워 구성원이 적은 경우가 많다.")+
+ item("다중 능력","","여러 학파의 헤르멘을 익힐 수 있지만 학파는 이를 거의 용납하지 않는다. 그래서 소속을 숨기거나 학파를 속이는 경우가 대부분이고, 학파 안에서 다른 능력까지 전수받은 예외도 소수 있다.")+'</div>'+
+ '<h2 style="margin-top:44px">길드</h2><p>길드는 여러 학파가 모인 조직이다. 전투 집단을 넘어 정치적, 경제적 영향력을 행사하며 세계의 권력 구조를 이룬다. 성향이나 목적이 비슷한 학파가 모이지만, 서로 다른 성향의 학파를 함께 둘 수도 있다.</p><p>세력과 영향력은 보유한 학파의 수와 구성원의 질로 정해진다. 길드가 원하는 인재는 다음과 같다.</p><div class="grid">'+
+ item("전투력이 뛰어난 능력자")+item("희귀한 능력을 가진 능력자")+item("전파가 어려운 고유 학파의 보유자")+item("다른 학파의 능력을 익힐 가능성이 높은 능력자")+'</div><p class="mute">길드는 강한 사람보다 새로운 학파를 더해 영향력을 넓혀 줄 인재를 더 높이 평가한다.</p>'}},
+academy:{l:"엘리시온 아카데미",h:function(){var c=[["3월","입학 및 능력 측정","능력을 확인하고 마력량, 제어력, 능력 등급, 기초 전투 능력을 평가한다."],["4월","개인 전투 평가","능력의 위력과 효율, 실전 대응력을 측정한다."],["5월","1학기 팀 전투 시험","무작위로 팀을 짜서 거점 점령전과 협동 전투를 치른다. 팀원 간 능력 조합도 평가한다."],["6월","실전 모의 전투","장애물과 지형이 있는 제한된 공간에서 제한 시간 안에 목표를 달성한다."],["7~8월","하계 자유기간","정규 시험과 교육이 진행되지 않는다.",1],["9월","2학기 팀 전투 시험","학생이 직접 팀원을 골라 팀을 짠다."],["10월","모의 전쟁","두 진영으로 나뉘어 지휘관을 세우고 거점을 점령하며 상대 지휘관을 제압한다."],["11월","길드 대항전","각 길드의 대표가 겨루는 공식 대결. 길드에 소속되지 않은 학생은 참여할 수 없다."],["12월","개인 토너먼트 및 졸업","전교생 토너먼트로 최종 우승자를 가리고 졸업한다."]];
+ return '<h2>엘리시온 아카데미</h2><p>능력자를 대상으로 하는 1년제 교육기관으로, 3월에 입학해 12월에 졸업한다. 길드들이 서로를 견제하면서도 교류하도록 만든 중립적인 곳이다.</p>'+
+ '<h3>설립 배경</h3><p>설립 이전에는 인재 확보 경쟁이 심해지고, 새 학파를 찾기 어려워졌으며, 길드 간 전쟁으로 인재가 계속 소모되고, 소규모 학파가 거대 길드에 흡수되어 사라졌다. 학파의 핵심 헤르멘을 직접 전수할 수 없는 곳이라 처음에는 성공 가능성이 낮게 평가되었다. 그러나 학생들이 서로의 능력과 전투 방식을 확인하면서 길드들은 새로운 인재와 학파를 발견할 기회를 얻었고, 정보와 인재의 교류가 아카데미의 예상 밖 가치가 되었다.</p>'+
+ '<h3>교육 과정</h3><div class="grid">'+item("이론 수업","","마력의 기본 정의와 마력 컨트롤 방법을 가르친다. 핵심 과정은 아니다.")+item("실습 수업","","교육의 중심. 모의 훈련으로 전투 상황과 시험을 겪으며 다른 학생들과 경쟁한다.")+'</div>'+
+ '<h3>연간 일정</h3><div class="cal">'+c.map(function(x){return '<article class="item'+(x[3]?' rest':'')+'"><div class="m">'+x[0]+'</div><h4>'+x[1]+'</h4><p>'+x[2]+'</p></article>'}).join('')+'</div>'}},
+students:{l:"학생 유형",h:function(){return '<h2>아카데미 안의 세력 유형</h2><p>학생들은 소속 길드의 규모, 입학 목적, 개인적인 목표에 따라 다섯 유형으로 나뉘고, 이 유형이 아카데미의 관계와 세력 구도를 만든다.</p><div class="grid">'+
+ item("소속 과시형","강력한 길드 소속","능력을 과시해 길드의 위상을 높이려고 입학했다.",["좋은 교육 환경과 지원을 받는다","길드에 대한 자부심이 강하다","다른 길드 학생을 무시하기도 한다","길드의 명예를 위해 움직여야 한다는 압박이 있다"])+
+ item("관찰형","강력한 길드가 파견","다른 학생들의 능력과 전투 방식을 관찰하고 정보를 모은다.",["기술과 전투 방식을 기록한다","필요하면 친분을 쌓아 정보를 얻는다","소속 길드에 정기적으로 보고한다"])+
+ item("입지 확보형","중소 규모 길드 소속","능력을 증명해 더 높은 위치를 차지하려고 입학했다.",["실전 경험이 풍부한 경우가 많다","강한 학생과의 경쟁을 즐긴다","자신의 학파를 인정받고 싶어 한다","대형 길드와의 협업이 목표다"])+
+ item("무소속 영입형","길드 없음","능력을 증명해 좋은 길드에 들어가는 것이 목표다.",["길드에 대한 정보가 부족하다","다른 학생들과의 관계가 중요하다","여러 길드의 영입 제안을 받을 수 있다","길드에 들어가면 자유가 줄어들 수 있다"])+
+ item("숨겨진 보물형","길드 없음, 모두가 탐내는 능력","자신의 능력을 공개하는 것 자체를 꺼리고, 특정 길드에 속하기를 거부하며 다른 길드의 접근을 경계한다.",["희귀하거나 활용도가 높은 능력을 가졌다","염력을 쓰는 척하며 진짜 능력을 숨긴다"])+'</div>'}},
+player:{l:"플레이어",h:function(){return '<h2>플레이어: 숨겨진 보물</h2><p>플레이어는 엘리시온 아카데미에 입학한 학생이며, 다섯 유형 중 숨겨진 보물형에 해당한다. 겉으로는 평범한 학생처럼 누구나 쉽게 익힐 수 있는 헤르멘인 염력을 쓰는 모습을 보인다.</p><p>어떤 점이 보물인지는 아직 정해져 있지 않으며 플레이어가 직접 정한다.</p><div class="grid">'+
+ item("숨기는 길","","진짜 힘을 숨긴 채 여러 길드와 학생들을 관찰하고, 원하는 길드가 어떻게 움직이는지 지켜본다.")+item("드러내는 길","","힘을 세상에 드러내고 압도적인 능력으로 아카데미와 길드의 질서에 영향을 준다.")+'</div><p>정체와 능력을 어디까지 공개할지는 플레이어의 선택이고, 그에 따라 이야기의 흐름과 주변 인물들의 관계가 달라진다.</p>'}}
+};
+var keys=Object.keys(D),toc=document.getElementById("toc"),view=document.getElementById("view");
+keys.forEach(function(k){var a=document.createElement("a");a.textContent=D[k].l;a.href="#"+k;a.dataset.k=k;toc.appendChild(a);var s=document.createElement("section");s.id=k;s.innerHTML=D[k].h();view.appendChild(s)});
+initInterp();
+if(location.hash){var t0=document.getElementById(location.hash.slice(1));if(t0)t0.scrollIntoView()}
+var secs=[].slice.call(view.querySelectorAll("section")),want=null,lock=0,tm;
+function setOn(k){[].forEach.call(toc.children,function(a){if(a.dataset.k===k){if(a.getAttribute("aria-current")!=="true"){a.setAttribute("aria-current","true");toc.scrollTo({left:a.offsetLeft-20,behavior:"smooth"})}}else a.removeAttribute("aria-current")})}
+function upd(){if(lock)return;var off=toc.getBoundingClientRect().bottom+16,cur=null,bot=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4;
+secs.forEach(function(s){if(s.getBoundingClientRect().top<=off)cur=s.id});
+if(bot&&want){var w=document.getElementById(want);if(w&&w.getBoundingClientRect().top>off)cur=want}else if(bot)cur=secs[secs.length-1].id;
+if(!bot)want=null;setOn(cur)}
+toc.addEventListener("click",function(e){var a=e.target.closest("a");if(!a)return;want=a.dataset.k;lock=1;setOn(want);clearTimeout(tm);tm=setTimeout(function(){lock=0;upd()},400)});
+window.addEventListener("scroll",function(){if(lock){clearTimeout(tm);tm=setTimeout(function(){lock=0;upd()},150)}else upd()},{passive:true});
+window.addEventListener("resize",upd);upd();
+</script>
+</body>
+</html>
